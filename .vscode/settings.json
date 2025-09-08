@@ -18,6 +18,8 @@
         "specialfunctions": "cpp",
         "splines": "cpp",
         "iostream": "cpp",
-        "cmath": "cpp"
+        "cmath": "cpp",
+        "string_view": "cpp",
+        "dense": "cpp"
     }
 }
